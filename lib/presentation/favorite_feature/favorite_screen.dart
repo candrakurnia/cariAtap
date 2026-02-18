@@ -258,43 +258,4 @@ class _FavoriteScreenState extends State<FavoriteScreen> {
       ),
     );
   }
-
-  Widget _cardList() {
-    return Container(
-      // padding: EdgeInsets.symmetric(horizontal: 8.0),
-      margin: EdgeInsets.symmetric(horizontal: 16.0, vertical: 16.0),
-      height: 200,
-      width: double.infinity,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(16.0),
-        color: Colors.white,
-      ),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.start,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Image.asset(
-            'assets/sample_house.png',
-            width: MediaQuery.of(context).size.width,
-            height: 120,
-            fit: BoxFit.fill,
-          ),
-          Text(
-            "Sunter Appartment",
-            style: GoogleFonts.poppins(
-              fontSize: 14.0,
-              fontWeight: FontWeight.bold,
-            ),
-          ),
-          Text(
-            "Sunter, Jakarta Utara",
-            style: GoogleFonts.poppins(
-              fontSize: 12.0,
-              fontWeight: FontWeight.w500,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
 }
