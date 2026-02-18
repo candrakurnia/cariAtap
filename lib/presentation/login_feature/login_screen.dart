@@ -222,6 +222,11 @@ class _LoginScreenState extends State<LoginScreen> {
                           width: MediaQuery.of(context).size.width * 0.4,
                           height: 48,
                           child: ElevatedButton(
+                            style: ButtonStyle(
+                              backgroundColor: WidgetStatePropertyAll(
+                                Colors.white,
+                              ),
+                            ),
                             onPressed: () {
                               Get.snackbar(
                                 'Info',
@@ -257,7 +262,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           child: ElevatedButton(
                             style: ButtonStyle(
                               backgroundColor: WidgetStatePropertyAll(
-                                Colors.white54,
+                                Colors.white,
                               ),
                             ),
                             onPressed: () {
