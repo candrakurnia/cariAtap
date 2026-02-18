@@ -1,7 +1,6 @@
 import 'package:cari_atap/api/api_service.dart';
 import 'package:cari_atap/common/state_enum.dart';
 import 'package:cari_atap/model/base_model.dart';
-import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 class RegisterController extends GetxController {
